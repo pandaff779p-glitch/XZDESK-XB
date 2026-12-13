@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">XLink Play</string>
+    <string name="nav_home">Hub</string>
+    <string name="nav_library">Games</string>
+    <string name="nav_clips">Clip AI</string>
+    <string name="nav_account">Xbox ID</string>
+    <string name="connect_microsoft_title">Connect Microsoft Account</string>
+    <string name="connect_microsoft_subtitle">Sign in with official Microsoft OAuth2 to access your Gamertag, Game Pass subscription, owned library, and Xbox Remote Play consoles.</string>
+    <string name="btn_sign_in_microsoft">Sign in with Microsoft</string>
+    <string name="btn_device_code">Use Browser Device Code</string>
+    <string name="btn_remote_play">Remote Play 60 FPS</string>
+    <string name="btn_cloud_play">Cloud Play 60 FPS</string>
+    <string name="btn_wake_console">Wake Console</string>
+    <string name="btn_pick_video">Pick Gameplay Video</string>
+    <string name="btn_analyze_video">Analyze with Gemini 4 Neon</string>
+</resources>

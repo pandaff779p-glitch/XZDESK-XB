@@ -1,0 +1,6 @@
+{
+  "name": "XLink Play",
+  "description": "Connect your Microsoft Xbox account, browse Game Pass and owned games, stream Remote Play at 60 FPS with low-latency on-screen controls, and analyze gameplay clips with Gemini 4 Neon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
