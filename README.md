@@ -34,7 +34,7 @@
 
 ## Instalação do APK
 
-1. Baixe o arquivo `app-debug.apk` na aba **Releases** (ou gere via menu do AI Studio / `./gradlew :app:assembleDebug`).
+1. Baixe o arquivo [`releases/XLinkPlay-v1.0.apk`](releases/XLinkPlay-v1.0.apk) direto deste repositório (ou na aba **Actions / Releases**).
 2. No celular Android, habilite *Instalar apps desconhecidos* para o seu gerenciador de arquivos e toque no APK para instalar.
 3. Abra o **XLink Play**, vá até a aba **Xbox ID** e conecte sua conta Microsoft.
 
